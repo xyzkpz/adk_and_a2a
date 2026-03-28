@@ -20,3 +20,10 @@ git commit -am "my-code"
 git push -u origin master
 git remote -v
 git status
+git add .
+git status
+git push -u origin master
+git commit -m "first commit"
+git config --global user.email kkishanppanchal@gmail.com
+git config --global user.name xyzkpz
+git commit -m "first commit"
