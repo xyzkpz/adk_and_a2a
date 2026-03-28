@@ -1,0 +1,17 @@
+{
+    "name": "operations_hub_agent",
+    "description": "VenueIQ: AI-powered stadium operations intelligence hub for Cymbal Stadiums. Analyzes venue incidents and generates structured operations reports with visual dashboards.",
+    "defaultInputModes": ["text/plain"],
+    "defaultOutputModes": ["application/json"],
+    "skills": [
+        {
+            "id": "operations_report",
+            "name": "Operations Report Generator",
+            "description": "Analyzes venue operation requests and incidents, generates structured reports with priority classification, required actions, and department assignments. Also creates visual status dashboards via the illustration agent.",
+            "tags": ["operations", "incident management", "reporting", "stadium", "maintenance", "safety"]
+        }
+    ],
+    "url": "https://operations-hub-agent-PROJECT_NUMBER.us-central1.run.app/a2a/operations_hub_agent",
+    "capabilities": {},
+    "version": "1.0.0"
+}
